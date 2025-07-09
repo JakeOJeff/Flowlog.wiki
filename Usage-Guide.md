@@ -5,7 +5,7 @@ You will be guided on how to use both the Flowlog Chrome Extension and the Deskt
 ## Chrome Extension
 
 * Install _Chrome_
-* Download the _latest_ Flowlog release (https://github.com/JakeOJeff/Flowlog/releases/tag/beta01)
+* Download the _latest_ Flowlog release (https://github.com/JakeOJeff/Flowlog/releases/tag/beta02)
 * Go to Chrome Settings
 * Head on over to _Extensions_ from the bottom left
 * Enable _Developer mode_ in the extensions page
@@ -14,7 +14,7 @@ You will be guided on how to use both the Flowlog Chrome Extension and the Deskt
 
 ## Desktop(Windows) App
 
-* Download the _latest_ Flowlog Desktop Release (https://github.com/JakeOJeff/Flowlog-Desktop/releases/tag/beta02)
+* Download the _latest_ Flowlog Desktop Release (https://github.com/JakeOJeff/Flowlog-Desktop/releases/tag/beta01)
 * Unzip the zip file
 * Run the _.exe_ files inside ( _Note : Do not drop the dll files or the exe from anywhere else from the folder_ )
  
